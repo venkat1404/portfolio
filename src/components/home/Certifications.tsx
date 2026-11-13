@@ -31,7 +31,7 @@ function CertCard({ cert }: { cert: Certification }) {
       )}
     >
       <div className="flex items-center gap-2">
-        <StatusBadge status={cert.status} />
+        <StatusBadge status={cert.status}>{inProgress ? "Studying toward" : undefined}</StatusBadge>
         {dateLabel && (
           <span className="font-mono tabular text-xs text-muted">
             {inProgress ? `Exam ${dateLabel}` : dateLabel}

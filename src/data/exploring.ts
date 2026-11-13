@@ -6,8 +6,8 @@ import type { ExploringEntry } from "./types";
 export const exploring: ExploringEntry[] = [
   {
     title: "AWS Certified Data Engineer, Associate",
-    status: "Preparing · exam August 2026",
-    why: "The gap between SSIS-on-Azure work at Accordion and modern cloud-native pipelines (Glue, Kinesis, Redshift) is the biggest single thing to close before graduation.",
+    status: "Studying toward",
+    why: "The gap between SSIS-on-Azure work at Accordion and modern cloud-native pipelines (Glue, Kinesis, Redshift) is the biggest single gap I want to close.",
     iconKey: "cloud",
   },
   {

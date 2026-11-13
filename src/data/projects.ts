@@ -5,6 +5,27 @@ import type { Project } from "./types";
 // Skydiving and IoT are excluded (see AUDIT.md §2, IoT stays as an experience bullet).
 export const projects: Project[] = [
   {
+    slug: "agent-evaluation-framework",
+    title: "Automated Agent Evaluation & Regression-Testing Framework",
+    summary:
+      "Capstone, in progress. An automated evaluation and regression-testing framework for enterprise generative AI agents, using golden datasets and LLM-as-judge scoring to flag regressions on every configuration change.",
+    description:
+      "A UMD Smith MS capstone (Fall 2026) where I serve as Evaluation Lead on a 5-person team building an automated evaluation and regression-testing framework for enterprise generative AI agents. I'm designing the golden-dataset construction methodology and defining metrics across retrieval quality (recall@k, precision, source coverage), generation quality (hallucination rate), and operational cost, applied to a sample domain using synthetic data. An LLM-as-judge scoring layer works as automated data-quality testing that flags regressions in agent performance whenever the agent's configuration changes. Progress is presented at biweekly stakeholder reviews.",
+    date: "2026-08",
+    inProgress: true,
+    filters: ["ML", "Engineering"],
+    metrics: [
+      { value: "recall@k", label: "retrieval-quality metrics" },
+      { value: "Hallucination rate", label: "generation-quality metric" },
+      { value: "Every config change", label: "regression check cadence" },
+    ],
+    tech: ["Python", "LLM-as-judge", "RAG", "Golden datasets", "Synthetic data"],
+    attribution: {
+      role: "Evaluation Lead",
+      teamSize: 5,
+    },
+  },
+  {
     slug: "financial-complaint-resolution",
     title: "Financial Complaint Resolution System",
     summary:
@@ -70,16 +91,16 @@ export const projects: Project[] = [
     slug: "healthcare-fraud-detection",
     title: "AI-Powered Healthcare Insurance Fraud Detection",
     summary:
-      "Provider-level fraud scoring on Kaggle healthcare data. Logistic Regression hit ROC-AUC 0.951; wired into a 5-tier decision-automation engine and a 6-page Streamlit command center.",
+      "Provider-level fraud scoring on Kaggle healthcare data. ROC-AUC 0.951 and recall 0.874; wired into a 5-tier decision-automation engine and a 6-page Streamlit command center.",
     description:
       "A UMD business-school capstone (BUDT 751, Spring 2026) that builds a decision-support system for small and mid-sized insurers. Provider-level features engineered from merged inpatient, outpatient, and beneficiary claims data drive Logistic Regression (ROC-AUC 0.951), Random Forest, and XGBoost models with sklearn boosting fallback. A 5-tier decision-automation engine converts fraud probabilities into operational routing actions (auto-approve through payment hold), enforced by responsible-AI guardrails: mandatory human review above $10,000 flagged claims, no auto-denial without prior fraud history, and a 6-page Streamlit command center for batch scoring, single-case review, and business-impact calculation.",
     date: "2026-05",
     filters: ["ML", "Engineering"],
     metrics: [
-      { value: "ROC-AUC 0.951", label: "provider-level Logistic Regression" },
+      { value: "ROC-AUC 0.951", label: "provider-level fraud model" },
+      { value: "0.874", label: "recall on fraudulent providers" },
       { value: "15+", label: "engineered provider features" },
       { value: "5-tier", label: "decision automation engine" },
-      { value: "6 pages", label: "Streamlit command center" },
     ],
     tech: [
       "Python",

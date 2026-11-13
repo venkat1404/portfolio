@@ -64,10 +64,11 @@ export default async function CaseStudyPage({
       ? orderedFeatured[currentIndex + 1]
       : null;
 
-  const dateLabel = new Date(project.date + "-01").toLocaleDateString("en-US", {
+  const startLabel = new Date(project.date + "-01").toLocaleDateString("en-US", {
     month: "long",
     year: "numeric",
   });
+  const dateLabel = project.inProgress ? `${startLabel} – Present` : startLabel;
 
   return (
     <>
@@ -85,7 +86,7 @@ export default async function CaseStudyPage({
             </Link>
 
             <p className="mb-4 font-mono text-xs uppercase tracking-widest text-muted">
-              Case study · {dateLabel}
+              {project.inProgress ? "In progress" : "Case study"} · {dateLabel}
             </p>
 
             <h1 className="mb-6 max-w-[900px] text-4xl md:text-5xl font-semibold tracking-tight text-foreground [text-wrap:balance]">
@@ -164,13 +165,22 @@ export default async function CaseStudyPage({
                     No case study yet
                   </p>
                   <p className="mt-2 text-sm leading-relaxed text-secondary">
-                    This project is listed on{" "}
-                    <Link href="/projects" className="text-accent underline">
-                      /projects
-                    </Link>{" "}
-                    with the source repo linked. A full case study lives on the
-                    three featured projects; the README on GitHub covers this
-                    one directly.
+                    {project.inProgress ? (
+                      <>
+                        This project is still underway. A full write-up will
+                        follow once the work wraps.
+                      </>
+                    ) : (
+                      <>
+                        This project is listed on{" "}
+                        <Link href="/projects" className="text-accent underline">
+                          /projects
+                        </Link>{" "}
+                        with the source repo linked. A full case study lives on
+                        the three featured projects; the README on GitHub covers
+                        this one directly.
+                      </>
+                    )}
                   </p>
                 </div>
               </>

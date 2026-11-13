@@ -10,10 +10,11 @@ type ProjectCardProps = {
 };
 
 export function ProjectCard({ project, layout = "vertical" }: ProjectCardProps) {
-  const dateLabel = new Date(project.date + "-01").toLocaleDateString("en-US", {
+  const startLabel = new Date(project.date + "-01").toLocaleDateString("en-US", {
     month: "short",
     year: "numeric",
   });
+  const dateLabel = project.inProgress ? `${startLabel} – Present` : startLabel;
 
   return (
     <article

@@ -7,7 +7,6 @@ export const certifications: Certification[] = [
     name: "AWS Certified Data Engineer, Associate (DEA-C01)",
     issuer: "Amazon Web Services",
     status: "in-progress",
-    date: "2026-08",
     context:
       "Deepening cloud-native data engineering fundamentals: Glue, Redshift, Kinesis, S3, and Lambda-based ingestion patterns.",
   },

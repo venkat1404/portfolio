@@ -6,7 +6,8 @@ export type ProjectSlug =
   | "financial-complaint-resolution"
   | "short-term-rental-quality"
   | "healthcare-fraud-detection"
-  | "spotify-hit-song-classification";
+  | "spotify-hit-song-classification"
+  | "agent-evaluation-framework";
 
 export type SkillCategory =
   | "Data Engineering & Pipelines"
@@ -88,6 +89,8 @@ export type Project = {
   /** Longer description for the case study hero and OG metadata. */
   description: string;
   date: string; // YYYY-MM
+  /** True while the project is still underway; renders "In progress" instead of a date. */
+  inProgress?: boolean;
   filters: ProjectFilter[];
   metrics: MetricChip[];
   tech: string[];
