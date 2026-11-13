@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { hero } from "@/data/hero";
 import { site } from "@/data/site";
 
-export const alt = "Venkat Gollangi · Data Engineer";
+export const alt = "Venkat Gollangi · Data Engineer | Analytics | AI Evaluation";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -85,7 +85,7 @@ export default function Image() {
               maxWidth: 900,
             }}
           >
-            Data Engineer · UMD Smith (MS Info Systems, GPA 3.95) · Available Fall 2026 & Jan 2027
+            Data Engineer | Analytics | AI Evaluation · UMD Smith (MS IS & AI, GPA 3.94)
           </div>
         </div>
       </div>

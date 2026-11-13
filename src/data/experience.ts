@@ -4,7 +4,42 @@ import type { ExperienceEntry } from "./types";
 // Copy is adapted from the resume - same facts, tightened for scannability.
 export const experience: ExperienceEntry[] = [
   {
+    company: "University of Maryland · Robert H. Smith School of Business",
+    location: "College Park, MD",
+    roles: [
+      {
+        title: "Teaching Assistant",
+        startDate: "2026-08",
+        endDate: "2026-10",
+        bullets: [
+          "Built rubrics and graded real-world data analyses for graduate and undergraduate students in Data Models & Decisions (BUDT 731) and Information Systems, AI & Digital Transformation (BMGT 301).",
+          "Taught Excel, Tableau, and generative AI tools (Gemini, NotebookLM) in hands-on sessions.",
+        ],
+        tech: ["Excel", "Tableau", "Gemini", "NotebookLM"],
+      },
+    ],
+  },
+  {
+    company: "Impact Consulting Fellowship",
+    subtitle: "UMD Center for Social Value Creation",
+    location: "College Park, MD",
+    roles: [
+      {
+        title: "Team Lead",
+        startDate: "2026-06",
+        endDate: "2026-08",
+        bullets: [
+          "Led a 5-person cross-functional team through a 9-week commercialization and market-entry engagement for a climate-tech startup, delivering the final strategy report and presentation to the client's leadership.",
+          "Showed that switching fabricators raises throughput rather than cutting cost by building a cost-and-capacity scaling model from 5 to 50 units a year, capping annual gross margin at $157K to $235K under current production.",
+          "Designed a governed-AI operating model: a 3-tier human-in-the-loop workflow, an audit-trail framework aligned with the NIST AI RMF, and a scored opportunity-sourcing spec that treats production capacity as a hard constraint.",
+        ],
+        tech: ["Excel", "Financial modeling", "NIST AI RMF"],
+      },
+    ],
+  },
+  {
     company: "Accordion India",
+    location: "Hyderabad, India",
     subtitle: "Global Private Equity Consulting & Analytics Hub",
     roles: [
       {
@@ -12,10 +47,10 @@ export const experience: ExperienceEntry[] = [
         startDate: "2024-06",
         endDate: "2025-06",
         bullets: [
-          "Accelerated downstream reporting 40% by building scalable SSIS ETL pipelines for US private equity portfolio companies, ingesting HubSpot, Google Analytics, and UKG data.",
-          "Cut manual effort by 20+ hours a month by automating repetitive workflows with UiPath and Power Automate.",
-          "Lifted client Net Promoter Score 20% by developing Power BI dashboards that gave stakeholders direct visibility into KPI movement.",
-          "Reduced new-pipeline development time 35% by creating reusable SSIS templates and standardizing data ingestion.",
+          "Accelerated downstream reporting 40% by building SSIS ETL pipelines that ingest HubSpot, Google Analytics, and UKG data for a US private-equity portfolio company.",
+          "Saved 20+ hours of manual work a month by automating recurring data-extraction and reconciliation workflows with UiPath and Power Automate.",
+          "Cut new-pipeline build time 35% by standardizing ingestion processes.",
+          "Contributed to a 20% increase in client NPS with Power BI dashboards tracking KPIs for portfolio-company stakeholders.",
         ],
         tech: ["SSIS", "SQL", "Power BI", "UiPath", "Power Automate", "SSMS"],
       },
@@ -24,9 +59,8 @@ export const experience: ExperienceEntry[] = [
         startDate: "2024-01",
         endDate: "2024-06",
         bullets: [
-          "Reduced critical-report query execution time 25% by partnering with senior engineers to optimize reporting-pipeline SQL.",
-          "Improved pipeline success rate 30% by monitoring and troubleshooting recurring ETL job failures.",
-          "Contributed to the design of five KPI dashboards in collaboration with business and engineering teams.",
+          "Cut execution time 25% by optimizing SQL queries in critical reporting pipelines.",
+          "Raised pipeline success rate 30% by monitoring ETL job failures and fixing recurring schema-mismatch and timeout issues.",
         ],
         tech: ["SQL", "SSIS", "SSMS"],
       },

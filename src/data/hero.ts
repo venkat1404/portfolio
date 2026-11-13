@@ -4,7 +4,7 @@
 export const hero = {
   eyebrow: {
     statusDot: true, // renders a small green dot to signal availability
-    text: "Available for Fall 2026 co-op · Jan 2027 full-time & internship · College Park, MD",
+    text: "Graduating Dec 2026 · Available Jan 2027 for full-time roles · College Park, MD",
   },
   headline: "Data. Clarity. Decisions.",
   subline:

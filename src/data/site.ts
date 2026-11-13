@@ -4,7 +4,7 @@ import type { SiteMeta } from "./types";
 // Every fact here is verified against the resume PDF.
 export const site: SiteMeta = {
   name: "Venkat Gollangi",
-  role: "Data Engineer",
+  role: "Data Engineer | Analytics | AI Evaluation",
   location: "College Park, MD",
   email: "venkat14@umd.edu",
   phone: "(240) 886-9396",
@@ -12,8 +12,8 @@ export const site: SiteMeta = {
   githubUrl: "https://github.com/venkat1404",
   resumeUrl: "/resume.pdf",
   availability:
-    "Available for Fall 2026 co-op and January 2027 full-time or internship roles.",
-  workAuthorization: "Authorized to work in the USA",
+    "Graduating December 2026. Available for full-time roles starting January 2027.",
+  workAuthorization: "Authorized to work in the U.S. under F-1 OPT",
 };
 
 // Target role list - used in hero subline keyword optimization and SEO.
@@ -24,13 +24,14 @@ export const targetRoles = [
   "Analytics Engineer",
   "Data Analyst",
   "Entry-level Data Scientist",
+  "AI Evaluation Engineer",
 ] as const;
 
 // Default SEO metadata. Per-route overrides live in each route's layout/page.
 export const seo = {
   titleTemplate: "%s · Venkat Gollangi",
-  defaultTitle: "Venkat Gollangi · Data Engineer & Analytics Engineer",
+  defaultTitle: "Venkat Gollangi · Data Engineer | Analytics | AI Evaluation",
   defaultDescription:
-    "MS Information Systems at UMD Smith (GPA 3.95, Terrapin Scholar). Built production ETL pipelines at Accordion India, multi-agent AI systems on the Anthropic API, and ML models placing 8th of 35 teams on Kaggle-style leaderboards.",
+    "MS Information Systems & AI at UMD Smith (GPA 3.94, Terrapin Scholar). Built production ETL pipelines at Accordion India, now leading evaluation on an AI-agent regression-testing capstone.",
   siteUrl: "https://venkatagollangi.netlify.app",
 } as const;

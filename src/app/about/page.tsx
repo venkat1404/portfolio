@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/Button";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Data Engineer with production ETL experience at Accordion India, currently at UMD Smith (MS Information Systems, GPA 3.95, Terrapin Scholar).",
+    "Data Engineer | Analytics | AI Evaluation. Evaluation Lead on an AI-agent capstone at UMD Smith (MS Information Systems & AI, GPA 3.94, Terrapin Scholar), formerly building production ETL at Accordion India.",
 };
 
 export default function AboutPage() {

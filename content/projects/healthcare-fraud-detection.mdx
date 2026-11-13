@@ -6,7 +6,7 @@ import { FraudPipelineDiagram } from "@/components/project/diagrams/FraudPipelin
 <TldrCard
   problem="Healthcare fraud triage today is manual and static-rule-driven; it misses fraud, floods investigators with false positives, and slows payment."
   solution="Provider-level fraud scoring (LogReg, RF, XGBoost), wired into a 5-tier decision-automation engine with responsible-AI guardrails and a 6-page Streamlit command center."
-  result="ROC-AUC 0.951 on the primary provider-level model. Fraud review restructured from unstructured triage into three risk-tiered queues."
+  result="ROC-AUC 0.951 and recall 0.874 at the provider level. Fraud review restructured from unstructured triage into three risk-tiered queues."
 />
 
 ## Overview
@@ -70,16 +70,16 @@ Fifteen-plus features aggregated to the provider level. Individual claims are no
 
 Class imbalance in fraud detection is severe. Accuracy alone would be misleading. We reported accuracy, precision, recall, F1, ROC-AUC, confusion matrix, and top-flagged precision at operational thresholds.
 
-The primary provider-level Logistic Regression hit ROC-AUC 0.951. Random Forest and XGBoost were within a few points, and used for robustness rather than as the primary decision maker.
+We compared Logistic Regression, Random Forest, and XGBoost on the same provider-level feature set. The best model reached ROC-AUC 0.951 with recall of 0.874 on fraudulent providers. In this setting, recall is the number that matters most, because a missed fraudulent provider costs far more than an extra case in the review queue.
 
 ## Results
 
 <ResultsGrid
   metrics={[
-    { value: "ROC-AUC 0.951", label: "provider-level Logistic Regression" },
+    { value: "ROC-AUC 0.951", label: "provider-level fraud model" },
+    { value: "0.874", label: "recall on fraudulent providers" },
     { value: "15+", label: "engineered provider features" },
     { value: "5-tier", label: "decision automation engine" },
-    { value: "6 pages", label: "Streamlit command center" },
   ]}
 />
 
