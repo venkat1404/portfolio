@@ -8,7 +8,7 @@ export const hero = {
   },
   headline: "Data. Clarity. Decisions.",
   subline:
-    "Data Engineer with production ETL experience across HubSpot, Google Analytics, and UKG at Accordion, accelerating downstream reporting 40% and cutting manual work 20+ hours a month.",
+    "Data engineering, analytics, and AI evaluation. I built ETL pipelines and Power BI dashboards at Accordion that sped up reporting 40%, and now lead evaluation on an AI-agent regression-testing framework at UMD.",
   primaryCta: {
     label: "View projects",
     href: "#projects",

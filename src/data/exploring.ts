@@ -2,7 +2,7 @@ import type { ExploringEntry } from "./types";
 
 // "Currently Exploring" section (spec §5.3): 3–4 refined cards demonstrating
 // curiosity, momentum, and growth. Each `why` connects the learning to the
-// target Data Engineer / BI Engineer / Data Analyst roles.
+// target Data Engineer / Analytics / AI Evaluation roles.
 export const exploring: ExploringEntry[] = [
   {
     title: "AWS Certified Data Engineer, Associate",
@@ -11,9 +11,9 @@ export const exploring: ExploringEntry[] = [
     iconKey: "cloud",
   },
   {
-    title: "Multi-agent AI systems with the Anthropic API",
-    status: "Building",
-    why: "The Financial Complaint Resolution System was the first real one. Extending the pattern to observability and eval harnesses that let a small team ship agents to production without regressions.",
+    title: "Evaluating and regression-testing AI agents",
+    status: "Building · capstone",
+    why: "Building agents is the easy part. Knowing whether a prompt or config change made one worse is the hard part. Golden datasets, LLM-as-judge scoring, and retrieval metrics are how a team ships agents without regressions.",
     iconKey: "sparkles",
   },
   {

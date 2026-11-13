@@ -1,6 +1,6 @@
 import type { Project } from "./types";
 
-// Featured order (spec-locked in Phase 0): Complaint → Rental → Healthcare on home.
+// Featured order on home: Agent Eval capstone → Complaint → Rental → Healthcare.
 // Spotify appears on /projects only as a lightweight card, no case study.
 // Skydiving and IoT are excluded (see AUDIT.md §2, IoT stays as an experience bullet).
 export const projects: Project[] = [
@@ -20,6 +20,7 @@ export const projects: Project[] = [
       { value: "Every config change", label: "regression check cadence" },
     ],
     tech: ["Python", "LLM-as-judge", "RAG", "Golden datasets", "Synthetic data"],
+    featured: 1,
     attribution: {
       role: "Evaluation Lead",
       teamSize: 5,
@@ -50,7 +51,7 @@ export const projects: Project[] = [
       "Pandas",
     ],
     githubUrl: "https://github.com/venkat1404/complaint-agent",
-    featured: 1,
+    featured: 2,
     attribution: { role: "Solo · self-directed" },
   },
   {
@@ -79,7 +80,7 @@ export const projects: Project[] = [
       "NumPy",
     ],
     githubUrl: "https://github.com/venkat1404/airbnb-rental-quality-classification",
-    featured: 2,
+    featured: 3,
     attribution: {
       // Team names confirmed from README; role split needs Venkat input (CONTENT_GAPS §3.2).
       role: "Team member, feature engineering & LightGBM tuning (pending)",
@@ -112,7 +113,7 @@ export const projects: Project[] = [
       "SHAP",
     ],
     githubUrl: "https://github.com/venkat1404/Healthcare-Fraud-Detection",
-    featured: 3,
+    featured: 4,
     attribution: {
       // 7-person team per README. Role and contributor names needed (CONTENT_GAPS §3.3).
       role: "Team member, role pending",

@@ -176,8 +176,8 @@ export default async function CaseStudyPage({
                         <Link href="/projects" className="text-accent underline">
                           /projects
                         </Link>{" "}
-                        with the source repo linked. A full case study lives on
-                        the three featured projects; the README on GitHub covers
+                        with the source repo linked. Full case studies live on
+                        the featured projects; the README on GitHub covers
                         this one directly.
                       </>
                     )}

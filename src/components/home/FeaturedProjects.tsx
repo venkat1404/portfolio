@@ -12,8 +12,8 @@ export function FeaturedProjects() {
       <Reveal>
         <SectionHeading
           eyebrow="Selected work"
-          title="Three projects, in the order I'd send them to a hiring manager."
-          description="Multi-agent AI on a real regulatory dataset, a competition-graded ML pipeline, and a decision-support system for healthcare fraud triage."
+          title="Four projects, in the order I'd send them to a hiring manager."
+          description="An evaluation framework for enterprise AI agents, multi-agent AI on a real regulatory dataset, a competition-graded ML pipeline, and a decision-support system for healthcare fraud triage."
         />
       </Reveal>
 
