@@ -22,26 +22,9 @@ export function ProjectCard({ project, layout = "vertical" }: ProjectCardProps) 
         "group relative overflow-hidden rounded-[var(--radius-lg)] border border-border bg-surface",
         "transition-[transform,border-color,background] duration-[var(--duration-base)] ease-[var(--ease-out)]",
         "hover:-translate-y-0.5 hover:border-border-strong hover:bg-surface-elevated",
-        layout === "horizontal" && "md:grid md:grid-cols-2",
       )}
     >
-      {/* Cover / visual placeholder - Phase 7 replaces with real architecture SVG */}
-      <div
-        aria-hidden
-        className={cn(
-          "relative flex items-center justify-center border-b border-border bg-background",
-          layout === "horizontal"
-            ? "aspect-video md:aspect-auto md:border-b-0 md:border-r"
-            : "aspect-video",
-        )}
-      >
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,var(--accent-soft)_0%,transparent_60%)]" />
-        <span className="relative font-mono text-[11px] uppercase tracking-widest text-muted">
-          Architecture diagram · Phase 7
-        </span>
-      </div>
-
-      <div className="flex flex-col gap-4 p-6">
+      <div className={cn("flex flex-col gap-4 p-6", layout === "horizontal" && "md:p-8")}>
         <div className="flex items-center gap-2 text-xs">
           <span className="font-mono tabular text-muted">{dateLabel}</span>
           <span className="text-muted">·</span>
@@ -80,7 +63,7 @@ export function ProjectCard({ project, layout = "vertical" }: ProjectCardProps) 
         </div>
 
         <div className="mt-2 inline-flex items-center gap-1.5 text-sm text-accent">
-          Read case study
+          {project.inProgress || !project.featured ? "View project" : "Read case study"}
           <ArrowUpRight
             aria-hidden
             strokeWidth={1.5}
